@@ -102,3 +102,9 @@ Quality-Gate semantics and automated evaluator boundaries are documented in
 ## Status
 
 Reference Implementation stage. The architecture baseline, machine-readable schemas, deterministic resolver, semantic validator, bounded Policy Engine, generic compiler backend, and Execution Record flow are implemented as an experimental vertical slice. Additional backends, automated gate evaluators, operational validation, and governance workflows remain future work. The framework is not yet a complete assurance method or compliance standard.
+
+
+
+## FAF · Claude Code und Codex
+
+Für Änderungen im Team gilt [der FAF-Ablauf](FAF-REVIEW.md). Vor der Umsetzung Ziel, Basisrevision, erlaubte Dateien und Abnahme festhalten. Ein Werkzeug implementiert, das andere prüft unabhängig den tatsächlichen Diff und den relevanten Quelltext. Tests und Review an denselben sauberen Commit binden. Fehlender Zugriff, Fehler oder Änderungen danach sperren die Übergabe bis zur erneuten Prüfung. Integration und Veröffentlichung bleiben beim Menschen. Engere Projektregeln gelten weiterhin.
